@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/mrashish10x/Problems-DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/mrashish10x/Problems-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/mrashish10x/Problems-DSA/tree/master/0088-merge-sorted-array) |
+| [0503-next-greater-element-ii](https://github.com/mrashish10x/Problems-DSA/tree/master/0503-next-greater-element-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mrashish10x/Problems-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/mrashish10x/Problems-DSA/tree/master/0682-baseball-game) |
 | [0835-image-overlap](https://github.com/mrashish10x/Problems-DSA/tree/master/0835-image-overlap) |
@@ -322,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/mrashish10x/Problems-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0143-reorder-list](https://github.com/mrashish10x/Problems-DSA/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/mrashish10x/Problems-DSA/tree/master/0234-palindrome-linked-list) |
+| [0503-next-greater-element-ii](https://github.com/mrashish10x/Problems-DSA/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/mrashish10x/Problems-DSA/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/mrashish10x/Problems-DSA/tree/master/0682-baseball-game) |
 | [0856-score-of-parentheses](https://github.com/mrashish10x/Problems-DSA/tree/master/0856-score-of-parentheses) |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0503-next-greater-element-ii](https://github.com/mrashish10x/Problems-DSA/tree/master/0503-next-greater-element-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/mrashish10x/Problems-DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Bit Manipulation
 |  |
